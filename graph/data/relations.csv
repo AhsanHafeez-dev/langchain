@@ -1,0 +1,10 @@
+source,target,relation
+ahsan,zohaib,,KNOWS
+ahsan,gulshan-e-iqbal,LIVES_IN
+zohaib,gulistan-e-johar,LIVES_IN
+gulistan-e-johar,Karachi,LOCATED_IN
+gulshan-e-iqbal,Karachi,LOCATED_IN
+zaid,ahsan,KNOWS
+zohaib,zaid,KNOWS
+zaid,latifabad,LIVES_IN
+latifabad,hydrebad,LOCATED_IN

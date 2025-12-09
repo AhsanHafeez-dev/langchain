@@ -1,0 +1,78 @@
+
+
+Video should be of 5-6 mins with audio + visual everything should be explain in audio (male loud and clear)
+video should have following segment 
+1. Title
+2. motivation
+3. Problems statement
+4. Objectives
+5. Contributions
+6. Methodology 
+7. Timeline
+
+Detail of each part is given below
+1. Title :
+Name of Project : WebSolved (AI POWERED WEBSITE BUILDER)
+Group Members:
+
+22f-BSCS-27 (Ahsan Hafeez)
+22F-BSCS-17 (Junaid Irfan)
+22F-BSCS-36 (Subhan Arif)
+22F-BSCS-3 (Aliyan Ali)
+2. Motivation :
+a story or use case of why we need a ai powered website builder which can build and deploy web from prompt
+3. Problem Statement:
+Problem statement can be divided into two further types technical and non-technical problems
+Technical Problems
+Single Agents : almost majority website builder(bolt.new dev.zero) use single agent so it cannot handle complex project due to context window because even for one line change whole project is fed as one agents works for all
+WebContainers :  builders like bolt.new use webcontainer which runs code on user device but it doesnot make experience uniform which was the whole purpose of web so that everyone can expereinve it,its experience depends upon machine specs
+No External Db provided : None of website builder allow for production db instead use local storage which cannot be pushed to production
+
+Too Much Generalization : all website builder doesnot provide specific tools for niche like there is not website builder for specific niche like e-commerce/lms etc
+No Improvement : 
+If user tries to build something and it gets stuck instead of improving that it remains same 
+NonTechnical Problems : 
+	Too Many Jargons : these builder when got error and even during interaction overload too much jargon which is not digestable to layman like asking wether you need react or next layman doesnot even know this
+	Little Abstraction : these builder provide complex uis and offload tons of files of code to user and this streaming makes user uncomfortable
+	No Human In loop:
+For paid user or large code bases there is not sr software enginner in loop which can speed up the process
+4.Objectives:
+	Multiple Agents : Multiples ai agents corporate together to buid ,test and deploy application
+	Container : instead of web container we will use sandbox such as e2b for code preview
+	Improvement CheckPoints : User feedback will be incorporated and steps will be taken
+	Niche : Our products tends to target niche such as e-commerece to provide end-to-end solution
+5. Contributions : 
+Comparisons of our Product / bolt.new / dev.zero
+ 6. Methodology  :
+We will use langchain / lang graph for agents  orchestration 
+Agents will be spawn on demand there will be managr agent on 24/7 
+Agents include (for frontend : ui + ux) ui can further be divided for specialize components
+Langsmith for monitoring
+Node-js for backend (auth , logging , ingest cronjobs , email notification mcp access)
+Sql + prisma 
+ 
+
+
+ProtoType:
+ 
+
+ 
+
+TimeLine : 
+ 
+
+
+1.	References : 
+Zhu, Yueheng, Chao Liu, Xuan He, Xiaoxue Ren, Zhongxin Liu, Ruwei Pan, and Hongyu Zhang. "AdaCoder: An Adaptive Planning and Multi-Agent Framework for Function-Level Code Generation." arXiv preprint arXiv:2504.04220 (2025).
+
+2.	Huang, D., Q. Bu, J. M. Zhang, M. Luck, and H. Cui. "Agentcoder: Multiagent-code generation with iterative testing and optimisation." arXiv preprint arXiv:2312.13010 (2023).
+
+
+3.	Islam, Md Ashraful, Mohammed Eunus Ali, and Md Rizwan Parvez. "Codesim: Multi-agent code generation and problem solving through simulation-driven planning and debugging." arXiv preprint arXiv:2502.05664 (2025).
+
+4.	Tong, Weixi, and Tianyi Zhang. "Codejudge: Evaluating code generation with large language models." arXiv preprint arXiv:2410.02184 (2024)
+
+
+5.	Novikov, Alexander; Ngân Vũ; Marvin Eisenberger; Emilien Dupont; Po-Sen Huang; Adam Zsolt Wagner; Sergey Shirobokov; Borislav Kozlovskii; Francisco J. R. Ruiz; Abbas Mehrabian; M. Pawan Kumar; Abigail See; Swarat Chaudhuri; George Holland; Alex Davies; Sebastian Nowozin; Pushmeet Kohli; Matej Balog. “AlphaEvolve: A Coding Agent for Scientific and Algorithmic Discovery.” arXiv preprint arXiv:2506.13131, June 16, 2025
+You can add description or extra things to it if needed but don’t be irrelevant
+

@@ -1,0 +1,31 @@
+1. stem
+2. token
+3. pos
+4. ner 
+5. specy lib pythin
+6  data clearning
+7. tokenizatoion      
+   web_en_core_sm 
+   stop words
+   triplets(dataset)
+   phi3 text struct based  ft 
+   sft supervised fine tuning
+   corpus -> feature engineering - >  ner model
+8. graph rag            
+problem statement
+objective
+abstract 
+into
+bacground 
+mehodology 
+result
+future work
+
+
+problem statement   
+objective and aims
+background
+research design and methods
+stregths and weakness
+budget and motivation
+references

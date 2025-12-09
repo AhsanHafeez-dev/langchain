@@ -1,0 +1,10 @@
+chai_type: masla_chai  # Inline comment
+temprature : hot
+serving: 2
+chai-recipe:
+  base: black_tea
+  milk: whole_milk
+
+chai-recipe2:
+  base: black_tea
+  
